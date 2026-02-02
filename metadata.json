@@ -1,0 +1,5 @@
+{
+  "name": "newsAI",
+  "description": "A modern, elegant news aggregator displaying the top 10 global stories.",
+  "requestFramePermissions": []
+}
